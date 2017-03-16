@@ -72,4 +72,33 @@ In general, I think I'd like to rework these lessons and give a bit more motivat
 
 '''Red Stickies'''
 
+* Encumbered second session
+* Too quick
+* A basic dictionary would be useful, and a slower pace for some steps
+* Too many information in a go and command based
+* A bit fast sometimes because the browser is slow
+* Too much info together
+* Too fast for learning programming (using command)
+* A little bit fast on certain topics
+* It was a bit rushed
+* Was losing concentration near the end - an extra break would have been good
+
 '''Green Stickies'''
+
+* Friendly and helpful demonstrators
+* Interesting content
+* Interesting
+* Very helpful information about UniProt and KEGG
+* KEGG
+* KEGG
+* How it works, really clear and useful
+* Well done each database for their function/use
+* Uniprot & KEGG, Browser and notebook
+* Awesome presentation
+* Great material coverage
+* The GitHub cloud is very useful - please keep it online as I will use it to revise
+* Demonstrators were helpful and very good at explaining things
+* Helpful when asking for help
+* Good explanations but difficult to follow at same time as doing something on the computer
+* Course well laid out
+* Many interesting info
