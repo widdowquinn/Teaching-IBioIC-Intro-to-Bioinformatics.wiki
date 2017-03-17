@@ -1,6 +1,6 @@
 = Presentation 16th March 2017 =
 
-== Session 01: Peter Kamei, covering platform and introduction ==
+== Session 01: Peter Cock, covering platform and introduction ==
 
 === Feedback ===
 
