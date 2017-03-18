@@ -55,6 +55,28 @@ Presented lessons:
 
 '''Red Stickies'''
 
+* I would have focused on PyMol basic commands and guide on how to use it on basic level
+* Not really useful for anyone that has a basic knowledge of protein structure
+* Would have been better looking at online available tool
+* Could have been more clear on way JMol was used
+* Structural protein stuff was a bit much for one afternoon after 1.5d of something else
+* A bit of carbohydrate model building would have been nice (since that's more relevant to my PhD)
+* More script of functions to play with proteins
+* Would have preferred more info on PyMol, but just from personal preference
+* Structural bioinformatics might be better welcome at a different time of the day, i.e. morning
 
 '''Green Stickies'''
 
+* Very interesting programs
+* Great to know basics of JMol
+* Easy to understand
+* Good explanation on various protein modelling
+* Basics of JMol, PDB good (for overview of tools that are free)
+* Thanks very much! The overlap info was very useful.
+* Overall very useful
+* Working with PDB database - overview of functions
+* Modelling databases
+* Playing with the structures of proteins was fun
+* Programs to perform structure
+* Alternative database
+* Great material and not vague at all
