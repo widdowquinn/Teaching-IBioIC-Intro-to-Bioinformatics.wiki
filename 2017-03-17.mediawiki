@@ -12,7 +12,38 @@ In future, when we use MyBinder for this section, we need to remember to: (1) pr
 
 '''Red Stickies'''
 
+* Rush towards the end
+* Too fast and difficult to keep up at times
+* Poor visibility from some seats (room setup)
+* 2nd half too fast - would rather have had less lunch break but followed it all better
+* Some bits were too fast to follow
+* It would be good to not time out!
+* Better room layout so everyone can see screen
+* Difficult to understand at the end and also I don't think I'll be able to reproduce this
+* Too fast to be followed in the most complicated part
+* It would have been useful to have a list of commands beforehand
+* Too fast, can't follow
+* Advantage of use this kind of notebook (for one who doesn't know any of programming) if he can do it using different programs
+* Jupyter losing connection (which couldn't be helped)
+* I felt a bit lost at the end
+
+
 '''Green Stickies'''
+
+* Very quick in problem solving and assistance
+* Helpful
+* 1st half good speed and clear explanations
+* Good explanation in beginning of course
+* Some useful tools for reproducibility
+* I liked being able to work along with code
+* Very useful info for my research
+* Making Jupyter notebook and "challenge" exercise
+* Our own hands-on starting a new notebook
+* Easier to follow at the beginning (compared to yesterday)
+* Demonstrators were good at explaining the code
+* Concept of notebook and programming
+
+
 
 
 == Session 04: Sue Jones, Structural Bioinformatics ==
