@@ -1,0 +1,29 @@
+= Presentation 17th March 2017 =
+
+== Session 03: Leighton Pritchard, Reproducible Research slides and Integration Exercise ==
+
+I felt the presentation ran a bit long and needs more trimming to reduce repetition [LP]
+
+The MyBinder presentation format worked much quicker than the SIBS virtual server. However, we fell foul of the 1hour cutoff time on the MyBinder service a couple of times, and this meant that many learners (and I) lost the notebook we'd been working on. In a desire to be helpful, some people saved their notebook and carried on with a restarted service, but others didn't. This led to a stage later - especially after the second MyBinder cutoff - where we had three different sets of people in three different stages, where I had to catch up everyone to the same point again, losing those whose notebooks were saved and reloaded, as I went through what was necessary to make the teaching point. That was particularly problematic in the last 15-20min, and that part of the session was very rushed as a consequence - I wasn't happy with my presentation or control of the room for that section, which was annoying as I thought it was going well until then. It also wasn't clear (in part due to the speed) to those who had saved their notebooks, and were perhaps paying less attention, when the material had caught up with them. I should have made it clearer that the last 15min were going to be a ''demonstration'' rather than interactive for everyone (as by that point many people were out of sync, and the time left wasn't sufficient to get everyone in the same place again). [LP]
+
+In future, when we use MyBinder for this section, we need to remember to: (1) produce short notebooks that can run in a single MyBinder session - trying to maintain one over a full session won't work; (2) get learners to save their notebooks on the desktop frequently; (3) not have more than one method in the room of coping with a MyBinder cutoff. If some people have not saved notebooks, then we should make sure ''everyone'' catches up ''from scratch'' (by which I mean with the minimal code to be productive in that lesson), otherwise a portion of the group can become inattentive, and compound the problem. [LP]
+
+=== Feedback ===
+
+'''Red Stickies'''
+
+'''Green Stickies'''
+
+
+== Session 04: Sue Jones, Structural Bioinformatics ==
+
+Presented lessons:
+
+
+=== Feedback ===
+
+'''Red Stickies'''
+
+
+'''Green Stickies'''
+
