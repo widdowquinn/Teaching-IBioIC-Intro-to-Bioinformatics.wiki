@@ -2,5 +2,7 @@ Welcome to the Teaching-IBioIC-Intro-to-Bioinformatics wiki!
 
 == Presentations ==
 
-* [[2017-03-16]]
-* [[2017-03-17]]
+=== 16-17/3/2017
+
+* [[Day One | 2017-03-16]]
+* [[Day Two | 2017-03-17]]
